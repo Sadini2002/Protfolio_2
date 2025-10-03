@@ -1,0 +1,92 @@
+*{
+    background-color: rgb(243, 246, 249);
+}
+.header
+{
+    background-color: rgb(9, 9, 9);
+    position: fixed;
+    top:0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+
+}
+.navbar a
+{
+   display: inline-block; 
+   font-size: 25px;
+   color: #771616;
+   text-decoration: none;
+   font-weight: 500;
+   margin-left: 35px;
+   transition:.3s;
+   opacity: 0;
+   animation: slideTop .5s ease forwards;
+   animation-delay: calc;
+
+
+}
+
+.navbar a:hover {
+    color: rgb(55, 0, 255);
+
+}
+.about-text h1 , h3 {
+color: rgb(46, 27, 248);
+text-align: center;
+}
+
+.about-text p {
+    width: 60%;
+      margin: 20px auto;
+      padding: 20px;
+      border: 2px solid #333;
+      border-radius: 10px;
+      background: #f9f9f9;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+@keyframes slideRight{
+    0%{
+    transform: translateX(-100px);
+    opacity: 0;
+    }
+    100%{
+        transform:translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes slideTop{
+    0%{
+    transform: translateY(100px);
+    opacity: 0;
+    }
+    100%{
+        transform:translateY(0px);
+        opacity: 1;
+    }
+}
+
+
+@keyframes slideBottom{
+    0%{
+    transform: translateY(-100px);
+    opacity: 0;
+    }
+    100%{
+        transform:translateY(0px);
+        opacity: 1;
+    }
+}
+
+
+
+
+
+

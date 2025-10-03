@@ -1,0 +1,212 @@
+*
+{
+    margin: 0;
+    padding: auto;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #111f29;
+    color: rgb(246, 241, 241);
+}
+
+body{
+    color: white;
+
+}
+.header
+{
+    background-color: blue;
+    position: fixed;
+    top:0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+
+}
+.logo
+{
+    position: relative;
+    font-size: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: default;
+    opacity: 0;
+    animation: slideRight .1s ease forwards;
+
+
+}
+.navbar a
+{
+   display: inline-block; 
+   font-size: 25px;
+   color: #fff;
+   text-decoration: none;
+   font-weight: 500;
+   margin-left: 35px;
+   transition:.3s;
+   opacity: 0;
+   animation: slideTop .5s ease forwards;
+   animation-delay: calc;
+
+
+}
+
+.navbar a:hover {
+    color: rgb(55, 0, 255);
+
+}
+
+
+.Home {
+    position: relative;
+    width: 100%;
+    justify-content: space-between;
+    height: 100vh;
+    background: url();
+    margin-bottom: 500px;
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    align-items: center;
+    padding: 70px 10% 0;
+
+
+}
+ .home-content{
+    max-width: 600px;
+    margin-bottom: 50px;
+    
+    
+}
+.home-content h3{
+    font-size: 32px;
+    font-weight: 700;
+    opacity: 100;
+    animation: slideBottom 2s ease forwords;
+    animation-delay: .7s;
+   
+}
+.home-content h3 span {
+    color: #0ef;
+}
+.home-content h3:nth-of-type(2){
+    margin-bottom: 30px;
+}
+.home-content h1{
+    font-size: 56px;
+    font-weight: 700;
+    margin: -3px;
+    color: rgb(241, 50, 139);
+
+}
+
+
+.home-content p{
+    font-size: 20px;
+    color: rgb(238, 226, 226);
+}
+.Home-sci a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #0ef;
+    border-radius: 50%;
+    font-size: 20px;
+    color: red;
+    text-decoration: none;
+    margin: 30px 15px 30px 0;
+
+
+}
+.Home-sci a:hover{
+    
+    color:  #081b29;
+    
+}
+.btn-box{
+    display: inline-block;
+    padding: 12px 28px;
+    background: #0ef;
+    border-radius: 40px;
+    font-size: 16px;
+    color: #081b29;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600
+    
+}
+.btn-box:hover{
+box-shadow: 0 0 5px cyan,
+0 0 25px cyan, 0 0 50px cyan,
+0 0 100px cyan , 0 0 200px cyan
+
+}
+@keyframes slideRight{
+    0%{
+    transform: translateX(-100px);
+    opacity: 0;
+    }
+    100%{
+        transform:translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes slideTop{
+    0%{
+    transform: translateY(100px);
+    opacity: 0;
+    }
+    100%{
+        transform:translateY(0px);
+        opacity: 1;
+    }
+}
+
+
+@keyframes slideBottom{
+    0%{
+    transform: translateY(-100px);
+    opacity: 0;
+    }
+    100%{
+        transform:translateY(0px);
+        opacity: 1;
+    }
+}
+
+.about-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    gap: 2 rem;
+    padding-bottom: 6 rem;
+    
+}
+.about-text h1 {
+    font-size: 50px;
+    color: blueviolet;
+}
+
+.about-text h3
+{
+    font-size: 30px;
+    line-height: 1.7;
+}
+.about-text p{
+    font-size: 20px;
+    line-height: 1.5;
+    color: black;
+    margin:15px 0 30px ;
+
+}
+
